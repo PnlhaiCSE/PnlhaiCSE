@@ -42,7 +42,9 @@ Build. Deploy. Learn. Repeat. 🚀
   <img width="20"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="40" alt="Pandas"/>
   <img width="20"/>
-  <img src="https://img.shields.io/badge/SciPy-0054A6?style=for-the-badge&logo=scipy&logoColor=white" height="40" alt="SciPy"/>
+  <a href="https://scipy.org" target="_blank">
+    <img src="https://img.shields.io/badge/SciPy-0054A6?style=for-the-badge&logo=scipy&logoColor=white" height="40" alt="SciPy"/>
+  </a>
   <img width="20"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg"  height="40" alt="Matplotlib"/>
   <img width="20"/>
